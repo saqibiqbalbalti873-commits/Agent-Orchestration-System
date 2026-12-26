@@ -1,0 +1,35 @@
+# Backend API
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-dotenv
+httpx
+
+# AI providers
+openai
+anthropic
+
+# Agent orchestration
+langgraph
+langchain-core
+langchain-openai
+langchain-anthropic
+
+# Database
+sqlalchemy
+psycopg[binary]
+alembic
+
+# Frontend
+streamlit
+requests
+
+# Data processing
+numpy
+pandas
+plotly
+
+# Testing
+pytest
+pytest-asyncio
